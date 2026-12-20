@@ -38,10 +38,9 @@ Brand brief from the client: *"Onze stijl is die van typische makers, onze kleur
 CreaCo has no own icon set. The brand barely uses icons — typography, numerals, pills and arrows (→) do the work. When UI needs icons, use **Lucide** (outline, 2px stroke — matches the 2px line system) via CDN, wrapped by the `Icon` component (substitution — flagged). No emoji, no PNG icons. The logo mark (bolt/torx head) is the only brand glyph.
 
 ## Logos (`assets/`)
-- `logo-horizontal.png`, `logo-stacked.png` — green mark + ink text, for white.
-- `logo-horizontal-reversed.png`, `logo-stacked-reversed.png` — green mark + white text, for ink/dark.
-- `logo-horizontal-white.png`, `logo-stacked-white.png` — all white, for green/photo.
-- `logo-mark.png` — mark only (cropped from the lockup).
+- `logo-stacked-green-black.png` — green mark + ink text, for white.
+- `logo-stacked-green-white.png` — green mark + white text, for ink/dark/green.
+- Only the stacked logo is in use. The horizontal and older lockups were removed on purpose; do not add them back.
 - `partners/de-hoop-logo-*.png` — Maakgemeenschap De Hoop stamp logo: black (default on CreaCo material, e.g. bottom-right of CTA slides), green, grey, yellow-black, teal-navy. Use as-is; never recolor to CreaCo green. Note its green (#00A651-ish) and the teal/yellow versions belong to De Hoop, not to the CreaCo palette.
 
 ## Index
